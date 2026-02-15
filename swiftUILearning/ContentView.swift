@@ -18,11 +18,11 @@ struct ContentView: View {
                     .border(Color.gray)
                 Text("Book Your Flight").bold().font(.headline)
                     
-                HStack{
-                    Text("with")
-                    Text("MP Connectivity")
-                    Text("- Your journey starts here!")
-                }
+//                HStack{
+//                    Text("with")
+//                    Text("MP Connectivity")
+//                    Text("- Your journey starts here!")
+//                }
                 Spacer()
             }
             .navigationTitle("Deshboard View")
